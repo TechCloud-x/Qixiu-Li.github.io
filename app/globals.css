@@ -732,7 +732,7 @@ main {
 
 .hero-outreach {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(150px, 0.42fr);
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
   min-width: 0;
   gap: 14px;
   align-items: stretch;
@@ -761,7 +761,6 @@ main {
 
 .hero-news-note {
   display: flex;
-  grid-column: 1 / -1;
   min-width: 0;
   max-width: 100%;
   flex-direction: column;
