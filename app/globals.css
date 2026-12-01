@@ -761,7 +761,9 @@ main {
 
 .hero-news-note {
   display: flex;
+  grid-column: 1 / -1;
   min-width: 0;
+  max-width: 100%;
   flex-direction: column;
   justify-content: center;
   gap: 9px;
@@ -771,7 +773,9 @@ main {
   border-radius: 0 10px 10px 0;
   background: var(--surface);
   color: var(--ink);
-  overflow-wrap: anywhere;
+  overflow-x: auto;
+  overscroll-behavior-inline: contain;
+  scrollbar-width: thin;
   text-decoration: none;
   transition:
     background-color var(--theme-duration) var(--theme-ease),
@@ -796,9 +800,11 @@ main {
 }
 
 .hero-news-note strong {
+  width: max-content;
   font-size: clamp(14px, 1.2vw, 18px);
   font-weight: 850;
   line-height: 1.5;
+  white-space: nowrap;
 }
 
 .hero-inline-link {

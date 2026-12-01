@@ -130,7 +130,7 @@ const content = {
     },
     heroPhdNotice:
       "寻找 2027 Fall PhD 岗位。我很乐意在硕士最后一年探索博士相关方向，并与您合作，向顶级期刊或会议投稿。",
-    heroNewsLabel: "近期新闻",
+    heroNewsLabel: "近期活动",
     heroNews: "我以第一作者撰写的论文 GrassmannMP 被 AAAI'27 接收！",
     explore: "探索我的工作",
     github: "GitHub",
@@ -358,7 +358,7 @@ const content = {
     },
     heroPhdNotice:
       "I am seeking PhD opportunities for Fall 2027 and would be delighted to explore potential doctoral research directions with you during the final year of my master’s program, with the goal of collaborating on submissions to top journals and conferences.",
-    heroNewsLabel: "Recent news",
+    heroNewsLabel: "Recent activity",
     heroNews: "My first-author paper GrassmannMP has been accepted at AAAI'27.",
     explore: "Explore my work",
     github: "GitHub",
@@ -594,7 +594,7 @@ const content = {
     },
     heroPhdNotice:
       "Je recherche une opportunité de doctorat pour l’automne 2027. Durant ma dernière année de master, je serais ravi d’explorer de nouvelles pistes de recherche en vue d’un doctorat et de collaborer avec vous afin de soumettre nos travaux à des revues ou conférences de premier plan.",
-    heroNewsLabel: "Actualité récente",
+    heroNewsLabel: "Activité récente",
     heroNews: "Mon article GrassmannMP, dont je suis le premier auteur, a été accepté à AAAI'27.",
     explore: "Découvrir mes travaux",
     github: "GitHub",
