@@ -131,7 +131,8 @@ const content = {
     heroPhdNotice:
       "寻找 2027 Fall PhD 岗位。我很乐意在硕士最后一年探索博士相关方向，并与您合作，向顶级期刊或会议投稿。",
     heroNewsLabel: "近期活动",
-    heroNews: "我以第一作者撰写的论文 GrassmannMP 被 AAAI'27 接收！",
+    heroNewsAuthor: "第一作者",
+    heroNews: "GrassmannMP 被 AAAI'27 接收！",
     explore: "探索我的工作",
     github: "GitHub",
     available: "欢迎研究交流与开源协作",
@@ -359,7 +360,8 @@ const content = {
     heroPhdNotice:
       "I am seeking PhD opportunities for Fall 2027 and would be delighted to explore potential doctoral research directions with you during the final year of my master’s program, with the goal of collaborating on submissions to top journals and conferences.",
     heroNewsLabel: "Recent activity",
-    heroNews: "My first-author paper GrassmannMP has been accepted at AAAI'27.",
+    heroNewsAuthor: "First author",
+    heroNews: "GrassmannMP accepted at AAAI'27.",
     explore: "Explore my work",
     github: "GitHub",
     available: "Open to research discussions and open-source collaboration",
@@ -595,7 +597,8 @@ const content = {
     heroPhdNotice:
       "Je recherche une opportunité de doctorat pour l’automne 2027. Durant ma dernière année de master, je serais ravi d’explorer de nouvelles pistes de recherche en vue d’un doctorat et de collaborer avec vous afin de soumettre nos travaux à des revues ou conférences de premier plan.",
     heroNewsLabel: "Activité récente",
-    heroNews: "Mon article GrassmannMP, dont je suis le premier auteur, a été accepté à AAAI'27.",
+    heroNewsAuthor: "Premier auteur",
+    heroNews: "GrassmannMP accepté à AAAI'27.",
     explore: "Découvrir mes travaux",
     github: "GitHub",
     available: "Ouvert aux échanges scientifiques et aux collaborations autour de projets open source",
@@ -1259,7 +1262,7 @@ export default function Home() {
                     <strong>{t.heroPhdNotice}</strong>
                   </p>
                   <a className="hero-news-note" href="#news-grassmannmp">
-                    <span className="hero-news-label">{t.heroNewsLabel}</span>
+                    <span className="hero-news-label">{t.heroNewsLabel} · {t.heroNewsAuthor}</span>
                     <strong>
                       <HighlightedNewsText text={t.heroNews} />
                     </strong>
