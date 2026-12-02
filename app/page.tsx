@@ -331,7 +331,7 @@ const content = {
     gmailAction: "Gmail 邮箱",
     contactAction: "在 GitHub 上联系我",
     footerLine: "为开放研究与好奇心而构建。",
-    lastUpdated: "最近更新 · 2026 年 11 月",
+    lastUpdated: "最近更新 · 2026 年 12 月",
   },
   en: {
     skip: "Skip to main content",
@@ -568,7 +568,7 @@ const content = {
     gmailAction: "Gmail",
     contactAction: "Connect on GitHub",
     footerLine: "Built for open research and curiosity.",
-    lastUpdated: "Last updated · November 2026",
+    lastUpdated: "Last updated · December 2026",
   },
   fr: {
     skip: "Aller au contenu principal",
@@ -805,7 +805,7 @@ const content = {
     gmailAction: "Gmail",
     contactAction: "Me contacter sur GitHub",
     footerLine: "Conçu pour la recherche ouverte et la curiosité.",
-    lastUpdated: "Dernière mise à jour · novembre 2026",
+    lastUpdated: "Dernière mise à jour · décembre 2026",
   },
 } as const;
 
