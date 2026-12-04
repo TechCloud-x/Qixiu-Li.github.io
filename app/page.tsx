@@ -16,6 +16,7 @@ type PublicationRecord = {
   venueName: string;
   authors: readonly string[];
   image: string;
+  imageAlt?: Record<Locale, string>;
   href: string | null;
 };
 
@@ -26,6 +27,20 @@ const locales: { id: Locale; label: string }[] = [
 ];
 
 const publicationRecords: readonly PublicationRecord[] = [
+  {
+    id: "grassmannmp",
+    title: "GrassmannMP: Grassmann Manifold Learning for Multi-follower Stackelberg Games",
+    venue: "AAAI'27",
+    venueName: "AAAI Conference on Artificial Intelligence (AAAI'27)",
+    authors: ["Qixiu Li", "Xiaoyong Li", "Xiang Zhu", "ZhongZhi He", "Yuehua Zhang"],
+    image: "publication-grassmannmp.png",
+    imageAlt: {
+      zh: "GrassmannMP 论文图示：置信半径、响应距离分布与实验结果对比",
+      en: "GrassmannMP paper figure: confidence radius, response-distance distribution, and experimental comparisons",
+      fr: "Figure de GrassmannMP : rayon de confiance, distribution des distances entre réponses et comparaison des résultats expérimentaux",
+    },
+    href: "https://arxiv.org/abs/2612.05186",
+  },
   {
     id: "tiao",
     title: "TIAO: Token Importance-Aware Policy Optimization for Text Summarization",
@@ -86,7 +101,7 @@ const publicationRecords: readonly PublicationRecord[] = [
 ];
 
 const newsDestinations: readonly { id?: string; href: string | null; external: boolean }[] = [
-  { id: "grassmannmp", href: null, external: false },
+  { id: "grassmannmp", href: "#publication-grassmannmp", external: false },
   { href: "#publication-tiao", external: false },
   { href: "#publication-everest", external: false },
   {
@@ -1496,7 +1511,10 @@ export default function Home() {
               >
                 <div className="publication-visual">
                   {/* eslint-disable-next-line @next/next/no-img-element */}
-                  <img src={visual(paper.image)} alt={`${paper.title} ${t.architectureAlt}`} />
+                  <img
+                    src={visual(paper.image)}
+                    alt={paper.imageAlt?.[locale] ?? `${paper.title} ${t.architectureAlt}`}
+                  />
                   <span className="paper-grid-label">
                     PAPER / {String(publicationRecords.length - index).padStart(2, "0")}
                   </span>

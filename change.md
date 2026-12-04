@@ -1,5 +1,12 @@
 # 修改记录
 
+## 2026-12-04 · 新增 GrassmannMP AAAI'27 论文
+
+- 在 Selected Publications 首位新增 `GrassmannMP: Grassmann Manifold Learning for Multi-follower Stackelberg Games`，标注 `AAAI'27`，倒序编号为 PAPER / 07。
+- 按 arXiv 页面核对标题和作者顺序：Qixiu Li、Xiaoyong Li、Xiang Zhu、ZhongZhi He、Yuehua Zhang；论文链接指向 `https://arxiv.org/abs/2612.05186`。
+- 使用用户提供的 PNG 原图，完整缩放、不裁剪，补充中文、英文和法文图像说明；保留现有明暗主题和响应式论文卡片样式。
+- 将已有 GrassmannMP 接收新闻的导航入口关联到新论文卡片，其他新闻、项目和论文记录不变。
+
 ## 2026-12-03 · 新增 GrassmannMP 官方代码项目
 
 - 在三语精选项目首位新增 GrassmannMP，标注 `AAAI'27` 官方代码，链接指向 `https://github.com/TechCloud-x/GrassmannMP`，原有项目顺延为 02–07。
