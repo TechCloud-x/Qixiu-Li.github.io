@@ -1,5 +1,9 @@
 # 修改记录
 
+## 2026-12-05 · 更正 GrassmannMP 作者姓名大小写
+
+- 将 GrassmannMP（AAAI'27）作者姓名 `ZhongZhi He` 更正为 `Zhongzhi He`，中文、英文和法文版本共用的论文记录同步生效；作者顺序及其他内容不变。
+
 ## 2026-12-04 · 新增 GrassmannMP AAAI'27 论文
 
 - 在 Selected Publications 首位新增 `GrassmannMP: Grassmann Manifold Learning for Multi-follower Stackelberg Games`，标注 `AAAI'27`，倒序编号为 PAPER / 07。

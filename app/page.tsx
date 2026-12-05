@@ -32,7 +32,7 @@ const publicationRecords: readonly PublicationRecord[] = [
     title: "GrassmannMP: Grassmann Manifold Learning for Multi-follower Stackelberg Games",
     venue: "AAAI'27",
     venueName: "AAAI Conference on Artificial Intelligence (AAAI'27)",
-    authors: ["Qixiu Li", "Xiaoyong Li", "Xiang Zhu", "ZhongZhi He", "Yuehua Zhang"],
+    authors: ["Qixiu Li", "Xiaoyong Li", "Xiang Zhu", "Zhongzhi He", "Yuehua Zhang"],
     image: "publication-grassmannmp.png",
     imageAlt: {
       zh: "GrassmannMP 论文图示：置信半径、响应距离分布与实验结果对比",
