@@ -166,7 +166,7 @@ const content = {
     focus: ["大模型强化学习后训练", "多模态智能体", "计算机视觉高效表征", "物理约束的时空预报与理解"],
     stats: [
       ["10+", "发表、投稿顶级会议论文"],
-      ["5W+", "累计奖学金"],
+      ["100K+", "累计奖学金"],
       ["∞", "持续探索的开放问题"],
     ],
     projectsKicker: "02 / 精选项目",
@@ -404,7 +404,7 @@ const content = {
     focus: ["Reinforcement-learning post-training for large models", "Multimodal agents", "Efficient computer-vision representations", "Physics-constrained spatiotemporal forecasting and understanding"],
     stats: [
       ["10+", "papers published at or submitted to top-tier conferences"],
-      ["¥50K+", "cumulative scholarships"],
+      ["100K+", "cumulative scholarships"],
       ["∞", "open questions under continued investigation"],
     ],
     projectsKicker: "02 / SELECTED PROJECTS",
@@ -650,7 +650,7 @@ const content = {
     focus: ["Post-entraînement des grands modèles par apprentissage par renforcement", "Agents multimodaux", "Représentations visuelles efficaces", "Prévision et compréhension spatio-temporelles sous contraintes physiques"],
     stats: [
       ["10+", "articles publiés ou soumis à des conférences de premier plan"],
-      ["50 k¥+", "montant cumulé des bourses"],
+      ["100K+", "montant cumulé des bourses"],
       ["∞", "questions ouvertes étudiées dans la durée"],
     ],
     projectsKicker: "02 / PROJETS SÉLECTIONNÉS",
