@@ -311,11 +311,12 @@ const content = {
       },
     ],
     honorItems: [
+      { date: "2026.11", title: "国家奖学金（硕士）" },
       { date: "2025.12", title: "2025 全球校园人工智能算法精英大赛", detail: "国家级一等奖" },
       { date: "2024.09", title: "新生奖学金" },
       {
         date: "2023.10",
-        title: "国家奖学金",
+        title: "国家奖学金（本科）",
         detail: "前 0.4%",
         links: [
           {
@@ -549,6 +550,7 @@ const content = {
       },
     ],
     honorItems: [
+      { date: "2026.11", title: "National Scholarship (Master’s)" },
       {
         date: "2025.12",
         title: "2025 Global Campus Artificial Intelligence Algorithm Elite Competition",
@@ -557,7 +559,7 @@ const content = {
       { date: "2024.09", title: "Incoming Student Scholarship" },
       {
         date: "2023.10",
-        title: "National Scholarship",
+        title: "National Scholarship (Undergraduate)",
         detail: "Top 0.4%",
         links: [
           {
@@ -795,6 +797,7 @@ const content = {
       },
     ],
     honorItems: [
+      { date: "11.2026", title: "Bourse nationale (master)" },
       {
         date: "12.2025",
         title: "Concours mondial universitaire d’élite en algorithmes d’intelligence artificielle 2025",
@@ -803,7 +806,7 @@ const content = {
       { date: "09.2024", title: "Bourse des nouveaux étudiants" },
       {
         date: "10.2023",
-        title: "Bourse nationale",
+        title: "Bourse nationale (licence)",
         detail: "Top 0,4 %",
         links: [
           {
